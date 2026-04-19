@@ -1,0 +1,25 @@
+.border-glow-card {
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--border-radius);
+  /* 1px static minimal border */
+  padding: 1px; 
+  background: rgba(255, 255, 255, 0.04);
+  transition: background 0.4s ease;
+  transform: translateZ(0); 
+}
+
+.border-glow-card:hover {
+  background: rgba(255, 255, 255, 0.12); /* Slightly brightens on hover */
+}
+
+.border-glow-inner {
+  position: relative;
+  z-index: 1;
+  background: var(--card-bg, #120F17);
+  border-radius: calc(var(--border-radius) - 1px);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}

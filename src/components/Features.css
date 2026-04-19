@@ -1,0 +1,337 @@
+.features {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 40px;
+  position: relative;
+}
+
+.features__layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 72px;
+}
+
+/* Left column */
+.features__left {
+  flex: 0 0 auto;
+  max-width: 440px;
+}
+
+.features__badge {
+  display: inline-block;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-full);
+  padding: 4px 14px;
+  color: var(--text-tertiary);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.features__heading {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.8vw, 44px);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 40px;
+}
+
+.features__heading-accent {
+  color: var(--accent);
+}
+
+.features__list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.features__item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.features__item-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.3);
+  flex-shrink: 0;
+}
+
+.features__item-title {
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 4px;
+  font-family: var(--font-display);
+}
+
+.features__item-desc {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+/* Right column */
+.features__right {
+  flex: 1;
+  position: relative;
+}
+
+.features__right-text {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 14.5px;
+  line-height: 1.75;
+  margin-bottom: 32px;
+}
+
+/* Mini card — crisp, flat */
+.features__mini-card {
+  background: rgba(16, 16, 20, 0.98);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 24px;
+}
+
+/* Mini card — fully matching provided structure */
+.features__mini-card {
+  background: #141414;
+  border-radius: 28px;
+  border: none;
+  padding: 24px;
+  width: 100%;
+  max-width: 580px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.features__mini-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.features__mini-label {
+  color: #f3f4f6;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: 0.5px;
+}
+
+.features__mini-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.features__mini-btn {
+  background: #2a2a2a;
+  color: #e5e7eb;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.features__mini-btn:hover {
+  background: #3a3a3a;
+}
+
+.features__mini-btn--primary {
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.features__mini-btn--icon {
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.features__mini-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.features__mini-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 200px;
+}
+
+.features__mini-value {
+  font-size: 64px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -2px;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.features__mini-desc {
+  color: #888888;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.features__mini-period-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.features__mini-period-icon {
+  background: #1f1f1f;
+  padding: 10px;
+  border-radius: 50%;
+  border: 1px solid #2a2a2a;
+  color: #999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.features__mini-period-label {
+  color: #666666;
+  font-size: 11px;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.features__mini-period-value {
+  color: #d1d5db;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.features__mini-chart-widget {
+  background: #1e1e1e;
+  border-radius: 20px;
+  padding: 20px;
+  width: 240px;
+  height: 200px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.features__mini-chart-title {
+  color: #e5e7eb;
+  font-size: 13px;
+  font-weight: 500;
+  z-index: 10;
+  position: relative;
+}
+
+.features__mini-grid-line {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  border-top: 1px dashed #444;
+  z-index: 0;
+}
+
+.features__mini-bars {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  height: 120px;
+  position: relative;
+  z-index: 10;
+  padding-bottom: 8px;
+}
+
+.features__mini-bar {
+  width: 44px;
+  border-radius: 50px;
+  position: relative;
+}
+
+.features__mini-bar--pink {
+  border: 2px solid #ff8fa3;
+  background-image: repeating-linear-gradient(-45deg, transparent, transparent 3px, #ff8fa3 3px, #ff8fa3 6px);
+  background-color: rgba(255, 143, 163, 0.15);
+}
+
+.features__mini-bar--purple {
+  border: 2px solid #9d80ff;
+  background-image: repeating-linear-gradient(-45deg, transparent, transparent 3px, #9d80ff 3px, #9d80ff 6px);
+  background-color: rgba(157, 128, 255, 0.15);
+}
+
+.features__mini-bar--cyan {
+  border: 2px solid #6ae0eb;
+  background-image: repeating-linear-gradient(-45deg, transparent, transparent 3px, #6ae0eb 3px, #6ae0eb 6px);
+  background-color: rgba(106, 224, 235, 0.15);
+}
+
+.features__mini-tooltip {
+  position: absolute;
+  top: 4px;
+  left: 10px;
+  background: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  padding: 4px 8px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.features__mini-tooltip-dot {
+  width: 6px;
+  height: 6px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.features__mini-tooltip span {
+  font-size: 10px;
+  color: #e5e7eb;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .features {
+    padding: 60px 20px;
+  }
+
+  .features__layout {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .features__left {
+    max-width: 100%;
+  }
+}

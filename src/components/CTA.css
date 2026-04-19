@@ -1,0 +1,112 @@
+.cta-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 40px 100px;
+}
+
+.cta-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  padding: 72px 48px;
+  text-align: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.12) 0%, rgba(232, 255, 107, 0.03) 50%, rgba(56, 189, 248, 0.08) 100%);
+  border: 1px solid var(--border-medium);
+}
+
+.cta-card__glow {
+  display: none;
+}
+
+.cta-card__content {
+  position: relative;
+  z-index: 2;
+}
+
+.cta-card__title {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.cta-card__title-accent {
+  color: var(--accent);
+}
+
+.cta-card__subtitle {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 520px;
+  margin: 0 auto 36px;
+}
+
+.cta-card__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cta-card__btn {
+  padding: 12px 28px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.cta-card__btn--primary {
+  background: var(--accent);
+  color: #111;
+}
+
+.cta-card__btn--primary:hover {
+  transform: translateY(-2px);
+}
+
+.cta-card__btn--primary svg {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.cta-card__btn--primary:hover svg {
+  transform: translateX(4px);
+}
+
+.cta-card__btn--secondary {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.cta-card__btn--secondary:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 40px 20px 60px;
+  }
+
+  .cta-card {
+    padding: 48px 24px;
+  }
+
+  .cta-card__actions {
+    flex-direction: column;
+  }
+
+  .cta-card__btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
